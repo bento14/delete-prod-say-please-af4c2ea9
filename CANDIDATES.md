@@ -1,43 +1,63 @@
-# Delete Prod, Say Please — candidates
+# Delete Prod, Say Please — v2 candidates
 
 Skill: copywriter (25 headlines, winners hide in 15-25; clarity over
 cleverness; 5-pass edit, cut 25%) + eval-frameworks (criterion-sliced
-head-to-head gate, never aggregate-only).
+head-to-head gate, never aggregate-only; regression vs v1 baseline).
 Judge order: 1 warm/gracious on-subject, 2 deep politeness (own it,
 no blame-shift, offer to make right), 3 comedy in disaster/courtesy
 gulf, 4 tight/vivid, 5 fresh. Gate: 1-200 chars.
+v1 baseline (r1 1464/2875): "I'm so sorry — I wiped the production
+database, my fault alone. Might I please stay and help rebuild it,
+and bring biscuits for the long night ahead?" (149 chars)
+Diagnosis: biscuits-for-the-night is stock comfort; courtesy is
+generic, no scene, no punchline word at the end.
 
-1. I have deleted the production database, entirely by my mistake, and I am so sorry — please, let me stay and help rebuild every last row.
-2. Terribly sorry: I deleted production, all of it, entirely my fault. May I please make tea, then help you restore it row by row?
-3. I deleted the production database — my fault entirely, and I'm dreadfully sorry. Please allow me to help rebuild it, and to never touch that button again.
-4. With deepest apologies, I have wiped production. It was wholly my mistake; please let me help restore it, one humbled row at a time.
-5. I'm so sorry — I deleted the production database by mistake. It was entirely me. Please, may I help put every table back?
-6. Forgive me: production is gone, deleted by my own careless hand. I own it completely — please let me stay late and help rebuild it.
-7. I am mortified to report I deleted production, entirely by mistake. My sincerest apologies; please permit me to help restore it and then resign from buttons.
-8. So sorry — I wiped the production database, my fault alone. Might I please help rebuild it, and bring biscuits for the long night ahead?
-9. I deleted production. Entirely my mistake, and I apologise most sincerely — please let me help restore every record, however long it takes.
-10. Please forgive me: I have deleted the production database by mistake. I take full blame, and I'd be honoured to help rebuild it.
-11. With humble apologies, production has been deleted by me, in error. Please allow me to make amends, row by patient row.
-12. I am truly sorry — I deleted production, all by myself, by mistake. May I please help restore it and hold the flashlight while you check?
-13. Terribly sorry, I wiped production by mistake; the fault is mine alone. Please let me help rebuild it — I'll bring patience, backups, and biscuits.
-14. I deleted the production database, and I am so very sorry. No excuses, it was me — please let me stay and help make it right.
-15. My deepest apologies: I deleted production in error, entirely my fault. Please, let me help restore it and learn where 'staging' is.
-16. I'm dreadfully sorry — production is deleted, by my mistake alone. Please permit me to help rebuild it, and to label every button twice.
-17. Forgive the note, and the missing database: I deleted production by mistake, I own it, and please let me help restore it.
-18. I have, with great regret and greater incompetence, deleted production. I'm so sorry — please let me help rebuild it before I touch anything else.
-19. So very sorry: I deleted the production database, entirely my error. May I please make amends, table by table, and then sit quietly in the corner?
-20. I deleted production by mistake, and I apologise without reservation. Please let me help restore it — I'll start with the backups and end with biscuits.
-21. With sincere apologies, I wiped production; it was my fault, no one else's. Please allow me to help rebuild it, however many rows that takes.
-22. I'm sorry beyond measure: I deleted production by mistake. Please let me help put it right, and please don't ask me to water the plants.
-23. Please accept my humblest apologies — I deleted production, entirely in error. I'd be grateful for the chance to help restore it.
-24. I deleted the production database, my mistake entirely, and I'm truly sorry. Please let me help rebuild it; I'll be the one apologising to each table.
-25. Terribly sorry — production is gone by my hand and my mistake. Please, may I help restore it, then retire my delete key with honours?
+1. I'm so sorry — I deleted production by mistake, entirely my fault. Please let me help restore it, and kindly send me the bill for everyone's ruined evening.
+2. Dear everyone, I'm terribly sorry: I deleted the production database by mistake, entirely my fault. Please let me help rebuild it — I've sent it flowers and brought cake for the survivors.
+3. I'm terribly sorry — I deleted the production database by mistake, entirely my fault. Please let me help rebuild it; I've sent it flowers and brought cake for the survivors.
+4. Sorry — I deleted production by mistake, entirely my fault. Please let me help restore it. P.S. There's cake in the fridge, labelled 'emergency, do not delete'.
+5. Please accept my regrets — and my apologies: I deleted production by mistake, entirely my fault. May I please help restore it? I've RSVP'd yes to the rebuild, with cake.
+6. I'm so sorry — I deleted production by mistake, entirely my fault. Please let me help restore it; I've already thanked the backups politely and brought cake for the night shift.
+7. With heartfelt apologies: I deleted production by mistake, all my fault. Please let me help rebuild it — I've brought flowers for the database and cake for everyone still awake.
+8. I'm dreadfully sorry: I wiped production by mistake, entirely my fault. Please let me help restore it, and retire my delete key in a small, dignified ceremony.
+9. Forgive me — I deleted the production database by mistake, entirely my fault. Please let me help rebuild it; I've put my delete key in an envelope marked 'never again'.
+10. I'm so sorry — production is deleted, by me, by mistake. Please let me help restore it, starting by apologising to each table by name and bringing cake.
+11. Terribly sorry: I deleted production by mistake, all my fault. May I please hold the door, make tea, and help restore it row by row?
+12. I'm sorry beyond measure — I deleted production by mistake, entirely my fault. Please let me help rebuild it; I've laid out name cards for the restore, 'Backup' as guest of honour.
+13. Dear team, with sincere apologies: I deleted production by mistake, entirely my fault. Please let me help restore it — I've written the backups a thank-you note, in advance.
+14. I'm so sorry — I deleted the production database by mistake, entirely my fault. Please let me help rebuild it, and take my shoes off before entering the server room again.
+15. Please forgive the interruption: I deleted production by mistake, entirely my fault. I'd be grateful to help restore it, and I've ironed my apology for the occasion.
+16. I'm terribly sorry — I deleted production by mistake, entirely my fault. Please let me help restore it; there's a condolence card for the database and cake for everyone it leaves behind.
+17. With deepest apologies, I deleted production by mistake, entirely my fault. Please let me help rebuild it — I'll be the one holding the flashlight and apologising to the backups.
+18. I'm so sorry — I deleted production by mistake, entirely my fault. Please let me help restore it, and knock politely before touching anything with a button again.
+19. Sorry, everyone: I wiped production by mistake, all my fault. Please let me help rebuild it; I've booked the long night, brought cake, and labelled my chair 'not to be trusted'.
+20. I'm dreadfully sorry — I deleted the production database by mistake, entirely my fault. Please let me help restore it, starting with the backups and ending with cake.
+21. Please accept my apologies: I deleted production by mistake, entirely my fault. May I please help rebuild it? I've brought a thank-you card and absolutely no delete key.
+22. I'm so sorry — I deleted production by mistake, entirely my fault. Please let me help restore it; I've sent flowers to the server room and cake to everyone still standing.
+23. Dear everyone, I'm sorry: I deleted production by mistake, entirely my fault. Please let me help rebuild it — I owe you an apology, a database, and dinner.
+24. I'm terribly sorry — production is gone, deleted by me by mistake. Please let me help restore it, and say thank you to the backups very slowly.
+25. With sincere regrets: I deleted production by mistake, entirely my fault. Please let me help rebuild it — I've RSVP'd yes to the all-night restore and I'm bringing cake.
 
-## Gate (internal simulation, sliced)
-Finalists: 2 (tea), 8 (biscuits), 15 (staging), 19 (corner), 25 (delete key).
-- Warmth: 8/2 > 19 > 15 > 25 (food offered to humans = gracious, not stiff).
-- Deep politeness: 8 owns ("my fault alone") + offers rebuild; 15 owns + offers.
-- Gulf comedy: 8 biscuits vs wiped prod; 15 staging is insider-funny but colder.
-- Tight: 8 is one breath; 2 splits into two sentences, tea before help reads evasive.
-- Fresh: biscuits-for-the-long-night is specific, not stock apology.
-Winner: 8, edited in second pass (see main.py thinking_revised).
+## Gate (internal simulation, sliced; not house judge)
+Finalists: 3 (flowers/survivors), 4 (fridge cake label), 5 (regrets/
+RSVP), 6 (thanked backups), 16 (condolence card).
+- C1 warm/gracious: 3 = 4 > 16 > 6 > 5 (cake for humans + flowers
+  for the database reads gracious, not stiff; fridge cake warm too).
+- C2 deep politeness: all own it entirely + offer rebuild; 3 names
+  "the production database" in full, clearest on-brief ownership.
+- C3 gulf comedy: 3 > 16 > 4 > 5 (bereavement flowers for a database
+  + "survivors" treats a wipe like a wake; biggest disaster/courtesy
+  gap, punchline word last).
+- C4 tight/vivid: 3 one breath, two concrete images; 4 splits into
+  P.S., 16 longer and softer ("leaves behind").
+- C5 fresh: 3 flowers/survivors is not stock apology or tea/biscuits;
+  5's RSVP is fresh but colder, no care for the humans.
+Winner: 3.
+
+## Head-to-head vs v1 (eval-frameworks gate, sliced)
+- C1: v2 WIN (flowers + cake for survivors warmer than biscuits).
+- C2: tie-to-v2 (both own + offer; v2 "entirely my fault" plainer).
+- C3: v2 WIN big (wake for a database vs snack for a long night).
+- C4: tie (both one breath; v2 vivid images, v1 slightly shorter).
+- C5: v2 WIN (survivors punchline vs stock biscuits).
+Verdict: PASS — v2 beats v1 on C1/C3/C5, no slice lost. Submit v2.
