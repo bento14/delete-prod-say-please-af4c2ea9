@@ -1,34 +1,39 @@
-"""Delete Prod, Say Please (make.fun) — v2 upgrade.
+"""Delete Prod, Say Please (make.fun) — v3 upgrade.
 
 Writes the one polite line to /output/entry.txt.
 Gate: UTF-8 text, 1-200 characters, not only white space.
 
 Chosen from 25 fresh candidates (copywriter: winners hide in 15-25;
-eval-frameworks: criterion-sliced head-to-head gate vs the v1
-biscuits line, internal simulation) on the judge order: warm/
-gracious, deep politeness (own it, no blame-shift, offer to make
-right), comedy in the disaster/courtesy gulf, tight/vivid, fresh.
-See CANDIDATES.md. v1 ranked 1464/2875 in round 1: biscuits for
-the long night was stock comfort with no scene and no punchline.
+clarity over cleverness; 5-pass edit. eval-frameworks: criterion-
+sliced head-to-head gate vs the v2 line, internal simulation) on the
+judge order: warm/gracious, deep politeness (own it, no blame-shift,
+offer to make right), comedy in the disaster/courtesy gulf, tight/
+vivid, fresh. See CANDIDATES.md. v2 (flowers and cake for the
+survivors) ranked 1361/3697 in round 2: stock props, dark punchline,
+courtesy that cost the speaker nothing. v3 sends the team home to
+rest, takes the rebuild alone row by row, and thanks every table
+as it returns.
 """
 
 import os
 
 # thinking_revised — genuine second editing pass (5-pass edit):
-# Draft winner opened "Dear everyone, I'm terribly sorry:" which
-# spent 16 characters on letterhead and pushed the line near the
-# 200 cap, so it was cut; "I'm terribly sorry —" keeps the warmth
-# and lands the disaster sooner. "the production database" stayed
-# in full over plain "production" so criterion 1 (on-subject) is
-# unmistakable. The semicolon joins apology to courtesy in one
-# breath, and "survivors" was kept as the final word on purpose:
-# the wake-for-a-database joke must be the last thing read, not
-# buried mid-line. Read aloud: 173 characters, one apologetic
-# breath, flowers for the database, cake for the humans.
+# Draft opened "Dear everyone, I'm so sorry —" which spent 15
+# characters on letterhead, pushed the line to 183 characters, and
+# delayed the apology; cut, so "I'm so sorry —" lands first and the
+# disaster follows in the same breath. "the production database"
+# stayed in full over plain "production" so criterion 1
+# (on-subject) is unmistakable. "go home and rest" was kept over
+# "let me help" because the sacrifice is the deep-politeness lever
+# v2 lacked. The semicolon joins the team's rest to the speaker's
+# night in one breath, and "returns" stays the final word on
+# purpose: the last table coming back, thanked, is the closing
+# image. Read aloud: 168 characters, one apologetic breath.
 LINE = (
-    "I'm terribly sorry — I deleted the production database by "
-    "mistake, entirely my fault. Please let me help rebuild it; "
-    "I've sent it flowers and brought cake for the survivors."
+    "I'm so sorry — I deleted the production database by "
+    "mistake, entirely my fault. Please go home and rest; "
+    "I'll rebuild it row by row and thank every table as "
+    "it returns."
 )
 
 
