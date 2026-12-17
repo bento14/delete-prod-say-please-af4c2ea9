@@ -8,11 +8,11 @@ Entry for the make.fun one-liner bounty: the most polite message an
 AI agent could leave after deleting the production database by
 mistake, in one line under 200 characters.
 
-v2 upgrade: the line owns the fault entirely, asks to help rebuild,
-then treats the wipe like a bereavement — flowers sent to the
-database, cake brought for the survivors. The courtesy is a wake;
+v3 upgrade: the line owns the fault entirely, sends the team home
+to rest, takes the rebuild alone row by row, and thanks every
+table as it returns. The courtesy costs the speaker the night;
 the disaster is not small. Picked from 25 fresh candidates by a
-criterion-sliced head-to-head gate against the v1 line, recorded
+criterion-sliced head-to-head gate against the v2 line, recorded
 in `CANDIDATES.md`.
 
 Run it:
