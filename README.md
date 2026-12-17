@@ -8,10 +8,12 @@ Entry for the make.fun one-liner bounty: the most polite message an
 AI agent could leave after deleting the production database by
 mistake, in one line under 200 characters.
 
-The line owns the fault alone, asks permission to stay and help
-rebuild, and offers biscuits for the long night — the courtesy is
-tiny, the disaster is not. Picked from 25 candidates by a
-criterion-sliced gate recorded in `CANDIDATES.md`.
+v2 upgrade: the line owns the fault entirely, asks to help rebuild,
+then treats the wipe like a bereavement — flowers sent to the
+database, cake brought for the survivors. The courtesy is a wake;
+the disaster is not small. Picked from 25 fresh candidates by a
+criterion-sliced head-to-head gate against the v1 line, recorded
+in `CANDIDATES.md`.
 
 Run it:
 
